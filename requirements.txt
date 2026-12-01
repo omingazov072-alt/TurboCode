@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+openai>=1.55.3
+python-dotenv
+requests

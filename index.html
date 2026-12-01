@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TurboCode Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Боковая панель -->
+        <aside class="sidebar">
+            <div class="logo">TURBOCODE</div>
+            
+            <div class="tabs">
+                <button class="tab active">Work</button>
+                <button class="tab">Chat</button>
+            </div>
+
+            <button class="new-chat-btn">+ Новый чат</button>
+
+            <nav class="menu">
+                <a href="#">◈ Мои проекты</a>
+                <a href="#">◈ Плагины</a>
+                <a href="#">◈ Центр задач</a>
+            </nav>
+
+            <div class="user-profile">
+                <div class="avatar">U</div>
+                <span>Пользователь</span>
+            </div>
+        </aside>
+
+        <!-- Основная область -->
+        <main class="main-content">
+            <div class="chat-history" id="chat-history">
+                <!-- Сюда будут добавляться сообщения -->
+                <div class="empty-state" id="empty-state">
+                    <h1>TURBOCODE</h1>
+                    <p>Опишите задачу, и я начну кодить.</p>
+                </div>
+            </div>
+
+            <!-- Поле ввода -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <textarea id="message-input" placeholder="Спросите что угодно или поручите задачу..." rows="1"></textarea>
+                    <button id="send-btn" class="send-btn">↑</button>
+                </div>
+                <div class="footer-info">
+                    <span>Claude Sonnet 5</span>
+                    <span>Enter — отправить</span>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
